@@ -81,3 +81,5 @@ footer { background: var(--ink); color: #d9e6ec; padding: 1.5rem 0; }
   .entry { gap: .3rem; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.profile-photo { position: relative; z-index: 1; display: block; width: min(100%, 240px); height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 14px; border: 2px solid #76c6be; margin: 1rem auto; }
