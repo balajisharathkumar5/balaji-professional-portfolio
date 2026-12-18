@@ -36,7 +36,7 @@ h1 { margin-bottom: .5rem; font-size: clamp(2.8rem, 6vw, 5.2rem); line-height: 1
 .secondary { border: 1px solid #708a9b; color: white; }
 .primary:hover, .secondary:hover { filter: brightness(.94); }
 .profile-card { position: relative; overflow: hidden; min-height: 275px; border: 1px solid #507185; border-radius: 18px; padding: 1.35rem; background: linear-gradient(140deg, #264459, #162d43 70%); }
-.profile-card::before, .profile-card::after { content: ""; position: absolute; pointer-events: none; border: 1px solid #57838a; border-radius: 50%; width: 210px; height: 210px; right: -80px; top: 28px; opacity: .55; }
+.profile-card::before, .profile-card::after { display: none; content: ""; position: absolute; pointer-events: none; border: 1px solid #57838a; border-radius: 50%; width: 210px; height: 210px; right: -80px; top: 28px; opacity: .55; }
 .profile-card::after { width: 155px; height: 155px; right: -53px; top: 55px; }
 .card-top, .card-bottom { position: relative; z-index: 1; color: #c8dbe3; font-size: .83rem; }
 .card-top { display: flex; align-items: center; gap: .55rem; }
